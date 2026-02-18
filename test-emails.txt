@@ -1,0 +1,11 @@
+# Add email addresses to test (one per line)
+# Lines starting with # are ignored
+# Empty lines are ignored
+
+# Example emails:
+test@example.com
+user@gmail.com
+invalid-email
+user@gmial.com
+
+# Add your test emails below:

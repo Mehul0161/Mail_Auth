@@ -1,0 +1,46 @@
+{
+  "name": "email-auth",
+  "version": "1.0.0",
+  "description": "Email verification module with SMTP checking and typo detection",
+  "main": "src/verifyEmail.js",
+  "type": "module",
+  "scripts": {
+    "test": "mocha tests/**/*.test.js",
+    "test:watch": "mocha tests/**/*.test.js --watch",
+    "test:coverage": "mocha tests/**/*.test.js --reporter json",
+    "test:emails": "node test-emails.js"
+  },
+  "keywords": [
+    "email",
+    "verification",
+    "smtp",
+    "validation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "esmock": "^2.7.3",
+    "jest": "^29.7.0",
+    "mocha": "^11.7.5",
+    "sinon": "^21.0.1"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "moduleNameMapper": {
+      "^(\\.{1,2}/.*)\\.js$": "$1"
+    },
+    "transform": {},
+    "collectCoverageFrom": [
+      "src/**/*.js"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "branches": 80,
+        "functions": 80,
+        "lines": 80,
+        "statements": 80
+      }
+    }
+  }
+}
